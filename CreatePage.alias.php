@@ -150,6 +150,16 @@ $specialPageAliases['scn'] = array(
 	'CreatePageRedirect' => array( 'CreaPaginaDiRinvio' ),
 );
 
+/** Serbian (Cyrilic) */
+$specialPageAliases['sr-ec'] = array(
+	'CreatePageRedirect' => array( 'НаправиПреусмерење' ),
+);
+
+/** Serbian (Latin) */
+$specialPageAliases['sr-el'] = array(
+	'CreatePageRedirect' => array( 'NapraviPreusmerenje' ),
+);
+
 /** Swedish (svenska) */
 $specialPageAliases['sv'] = array(
 	'CreatePageRedirect' => array( 'Skapa_sidomdirigering' ),
