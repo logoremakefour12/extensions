@@ -3,9 +3,9 @@
 /**
  * Initialization file for the Create Page extension.
  *
- * Documentation:	 		https://www.mediawiki.org/wiki/Extension:Create_Page
- * Support					https://www.mediawiki.org/wiki/Extension_talk:Create_Page
- * Source code:				http://svn.wikimedia.org/viewvc/mediawiki/trunk/extensions/CreatePage
+ * Documentation: https://www.mediawiki.org/wiki/Extension:Create_Page
+ * Support: https://www.mediawiki.org/wiki/Extension_talk:Create_Page
+ * Source code: https://gerrit.wikimedia.org/r/#/admin/projects/mediawiki/extensions/CreatePage
  *
  * @file CreatePage.php
  * @ingroup CreatePage
