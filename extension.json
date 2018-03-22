@@ -1,0 +1,51 @@
+{
+	"name": "Create Page",
+	"version": "0.5.0",
+	"author": [
+		"[https://www.mediawiki.org/wiki/User:Jeroen_De_Dauw Jeroen De Dauw]",
+		"Ike Hecht"
+	],
+	"url": "https://www.mediawiki.org/wiki/Extension:Create_Page",
+	"descriptionmsg": "cp-desc",
+	"license-name": "GPL-3.0-or-later",
+	"type": "other",
+	"requires": {
+		"MediaWiki": ">= 1.25.0"
+	},
+	"SpecialPages": {
+		"CreatePageRedirect": "SpecialCreatePageRedirect"
+	},
+	"MessagesDirs": {
+		"CreatePage": [
+			"i18n"
+		]
+	},
+	"ExtensionMessagesFiles": {
+		"CreatePageAlias": "CreatePage.alias.php",
+		"CreatePageMagic": "CreatePage.magic.php"
+	},
+	"AutoloadClasses": {
+		"CreatePageHook": "CreatePage.hook.php",
+		"SpecialCreatePageRedirect": "SpecialCreatePageRedirect.php"
+	},
+	"ResourceModules": {
+		"ext.createPage": {
+			"scripts": "modules/createPage.searchSuggest.js",
+			"dependencies": "mediawiki.searchSuggest"
+		}
+	},
+	"ResourceFileModulePaths": {
+		"localBasePath": "",
+		"remoteExtPath": "CreatePage"
+	},
+	"Hooks": {
+		"ParserFirstCallInit": "CreatePageHook::efParserFirstCallInit",
+		"BeforePageDisplay": "CreatePageHook::efBeforePageDisplay"
+	},
+	"config": {
+		"CreatePageEditExisting": false,
+		"CreatePageUseVisualEditor": false
+	},
+	"@note": "Configuration parameters: Set CreatePageEditExisting- ture to edit existing pages. And Set CreatePageUseVisualEditor - true to redirect to VisualEditor for page creation..",
+	"manifest_version": 1
+}
