@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f63691af_907b8a14",
+        "filename": "CreatePage.hook.php",
+        "patchSetId": 3
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 4064
+      },
+      "writtenOn": "2019-07-16T17:59:00Z",
+      "side": 1,
+      "message": "This line should be indented with one tab more.",
+      "range": {
+        "startLine": 53,
+        "startChar": 1,
+        "endLine": 53,
+        "endChar": 13
+      },
+      "revId": "b76f3467406d7e1c9f4973fc88b9be17dfadeea3",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4f891115_50647cbc",
+        "filename": "extension.json",
+        "patchSetId": 3
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 4064
+      },
+      "writtenOn": "2019-07-16T17:59:00Z",
+      "side": 1,
+      "message": "These can be placed under the documentation for the configuration settings by changing the manifest version to 2. (https://www.mediawiki.org/wiki/Manual:Extension.json/Schema#Changes_in_manifest_version_2)",
+      "range": {
+        "startLine": 49,
+        "startChar": 1,
+        "endLine": 49,
+        "endChar": 184
+      },
+      "revId": "b76f3467406d7e1c9f4973fc88b9be17dfadeea3",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    }
+  ]
+}
