@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "41a7c405_a48250be",
+        "filename": "extension.json",
+        "patchSetId": 5
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 4064
+      },
+      "writtenOn": "2019-07-20T17:07:05Z",
+      "side": 1,
+      "message": "With manifest_version 2, the required version would be 1.29.0.",
+      "range": {
+        "startLine": 13,
+        "startChar": 16,
+        "endLine": 13,
+        "endChar": 25
+      },
+      "revId": "e8f07694ad161f583319328152847bfc70782486",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5ba999ee_4279fef8",
+        "filename": "extension.json",
+        "patchSetId": 5
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 4064
+      },
+      "writtenOn": "2019-07-20T17:07:05Z",
+      "side": 1,
+      "message": "Config with manifest_version 2 uses a different syntax (https://www.mediawiki.org/wiki/Manual:Extension.json/Schema#Changes_in_manifest_version_2)",
+      "range": {
+        "startLine": 46,
+        "startChar": 2,
+        "endLine": 47,
+        "endChar": 36
+      },
+      "revId": "e8f07694ad161f583319328152847bfc70782486",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    }
+  ]
+}
