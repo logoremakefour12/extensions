@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "51975786_21f1aa3f",
+        "filename": "extension.json",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 8573
+      },
+      "writtenOn": "2021-01-22T18:45:23Z",
+      "side": 1,
+      "message": "Video? Should be \"Create Page\"",
+      "revId": "725cb7bb74ca576604b107dff11cf30ebdd0600f",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d5f2c728_a43e8682",
+        "filename": "extension.json",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 8573
+      },
+      "writtenOn": "2021-01-22T18:45:23Z",
+      "side": 1,
+      "message": "Should be \"Create_Page\"",
+      "revId": "725cb7bb74ca576604b107dff11cf30ebdd0600f",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "18d6b592_95777ab6",
+        "filename": "extension.json",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 8573
+      },
+      "writtenOn": "2021-01-22T18:45:23Z",
+      "side": 1,
+      "message": "This is not really necessary",
+      "revId": "725cb7bb74ca576604b107dff11cf30ebdd0600f",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    }
+  ]
+}
