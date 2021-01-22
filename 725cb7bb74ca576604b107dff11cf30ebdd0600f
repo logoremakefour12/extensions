@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "3e2ef627_0db8dffa",
+        "filename": "extension.json",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 4879
+      },
+      "writtenOn": "2021-01-22T20:48:02Z",
+      "side": 1,
+      "message": "Ahh, mistake, thank you!",
+      "parentUuid": "51975786_21f1aa3f",
+      "revId": "725cb7bb74ca576604b107dff11cf30ebdd0600f",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d5f2c728_a43e8682",
         "filename": "extension.json",
         "patchSetId": 2
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "4382bef2_8e2eeec3",
+        "filename": "extension.json",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 4879
+      },
+      "writtenOn": "2021-01-22T20:48:02Z",
+      "side": 1,
+      "message": "Ok, fixed.",
+      "parentUuid": "d5f2c728_a43e8682",
+      "revId": "725cb7bb74ca576604b107dff11cf30ebdd0600f",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "18d6b592_95777ab6",
         "filename": "extension.json",
         "patchSetId": 2
@@ -47,6 +83,24 @@
       "writtenOn": "2021-01-22T18:45:23Z",
       "side": 1,
       "message": "This is not really necessary",
+      "revId": "725cb7bb74ca576604b107dff11cf30ebdd0600f",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8885b6d1_5b9387d5",
+        "filename": "extension.json",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 4879
+      },
+      "writtenOn": "2021-01-22T20:48:02Z",
+      "side": 1,
+      "message": "Really?",
+      "parentUuid": "18d6b592_95777ab6",
       "revId": "725cb7bb74ca576604b107dff11cf30ebdd0600f",
       "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
       "unresolved": true
