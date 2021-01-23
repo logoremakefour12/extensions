@@ -122,6 +122,24 @@
       "revId": "725cb7bb74ca576604b107dff11cf30ebdd0600f",
       "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e372082e_cddf4e4d",
+        "filename": "extension.json",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 4879
+      },
+      "writtenOn": "2021-01-23T01:14:51Z",
+      "side": 1,
+      "message": "Ah, thank you! I\u0027ve removed it now.",
+      "parentUuid": "57845c36_b4caf5b8",
+      "revId": "725cb7bb74ca576604b107dff11cf30ebdd0600f",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
     }
   ]
 }
