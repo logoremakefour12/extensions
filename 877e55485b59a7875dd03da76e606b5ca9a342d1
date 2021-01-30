@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7ae13017_97ae042b",
+        "filename": "extension.json",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2021-01-30T20:52:33Z",
+      "side": 1,
+      "message": "Since you\u0027re registering just one callback, no need to use arrays here, this\u0027ll do:\n\n\"BeforePageDisplay\": \"CreatePageHooks::addCreatePageModules\",\n\"ParserFirstCallInit: \"CreatePageHooks::setupParserFunction\"",
+      "range": {
+        "startLine": 32,
+        "startChar": 2,
+        "endLine": 37,
+        "endChar": 4
+      },
+      "revId": "877e55485b59a7875dd03da76e606b5ca9a342d1",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b0cd3b7_23c7b0dd",
+        "filename": "extension.json",
+        "patchSetId": 4
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2021-01-30T20:52:33Z",
+      "side": 1,
+      "message": "scripts",
+      "range": {
+        "startLine": 55,
+        "startChar": 4,
+        "endLine": 55,
+        "endChar": 10
+      },
+      "revId": "877e55485b59a7875dd03da76e606b5ca9a342d1",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "19a815dd_142a8f6f",
+        "filename": "includes/CreatePageHooks.php",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2021-01-30T20:52:33Z",
+      "side": 1,
+      "message": "This is technically unrelated to your changes here since we\u0027re talking about a problem that was already present, but loading this JS on *every* page ever is unnecessarily heavy...I\u0027m not sure what is the best way to restrict it, but the very least it should probably _not_ be loaded on NS_SPECIAL(/NS_MEDIA). But that\u0027s something to be tracked on Phabricator and to be fixed separately, I suppose.",
+      "range": {
+        "startLine": 8,
+        "startChar": 1,
+        "endLine": 10,
+        "endChar": 2
+      },
+      "revId": "877e55485b59a7875dd03da76e606b5ca9a342d1",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "869c7177_0d3d1470",
+        "filename": "includes/CreatePageHooks.php",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2021-01-30T20:52:33Z",
+      "side": 1,
+      "message": "Too much indentation, be consistent with line 29.",
+      "range": {
+        "startLine": 34,
+        "startChar": 2,
+        "endLine": 34,
+        "endChar": 4
+      },
+      "revId": "877e55485b59a7875dd03da76e606b5ca9a342d1",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    }
+  ]
+}
