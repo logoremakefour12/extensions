@@ -1,7 +1,7 @@
 /*!
  * Add page name suggestions to the createPage form.
- * Borrowed from mediawiki.searchSuggest.js - main modifications include removal of unneeded code and
- * renaming of the selectors.
+ * Borrowed from mediawiki.searchSuggest.js - main modifications include removal of unneeded code
+ * and renaming of the selectors.
  */
 ( function ( mw, $ ) {
 	$( function () {
@@ -122,7 +122,8 @@
 			} )
 			// In most skins (at least Monobook and Vector), the font-size is messed up in <body>.
 			// (they use 2 elements to get a sane font-height). So, instead of making exceptions for
-			// each skin or adding more stylesheets, just copy it from the active element so auto-fit.
+			// each skin or adding more stylesheets, just copy it from the active element so
+			// auto-fit.
 			.each( function () {
 				var $this = $( this );
 				$this

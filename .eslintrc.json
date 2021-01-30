@@ -10,8 +10,8 @@
 		"jQuery": false
 	},
 	"rules": {
-		"one-var": "warn",
-		"vars-on-top": "warn",
-		"no-jquery/no-global-selector": "warn"
+		"one-var": "off",
+		"vars-on-top": "off",
+		"no-jquery/no-global-selector": "off"
 	}
 }
