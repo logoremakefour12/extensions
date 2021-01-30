@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d9f47240_b19cf6cd",
+        "filename": "extension.json",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 4879
+      },
+      "writtenOn": "2021-01-30T22:51:15Z",
+      "side": 1,
+      "message": "Oh yes, I forgot on this. Done.",
+      "parentUuid": "7ae13017_97ae042b",
+      "range": {
+        "startLine": 32,
+        "startChar": 2,
+        "endLine": 37,
+        "endChar": 4
+      },
+      "revId": "877e55485b59a7875dd03da76e606b5ca9a342d1",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3b0cd3b7_23c7b0dd",
         "filename": "extension.json",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "877e55485b59a7875dd03da76e606b5ca9a342d1",
       "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7984e642_7462d6fc",
+        "filename": "extension.json",
+        "patchSetId": 4
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 4879
+      },
+      "writtenOn": "2021-01-30T22:51:15Z",
+      "side": 1,
+      "message": "Fixed",
+      "parentUuid": "3b0cd3b7_23c7b0dd",
+      "range": {
+        "startLine": 55,
+        "startChar": 4,
+        "endLine": 55,
+        "endChar": 10
+      },
+      "revId": "877e55485b59a7875dd03da76e606b5ca9a342d1",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "55cfa510_f94924e2",
+        "filename": "includes/CreatePageHooks.php",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 4879
+      },
+      "writtenOn": "2021-01-30T22:51:15Z",
+      "side": 1,
+      "message": "Makes sense, let\u0027s work on this in another patch/task.",
+      "parentUuid": "19a815dd_142a8f6f",
+      "range": {
+        "startLine": 8,
+        "startChar": 1,
+        "endLine": 10,
+        "endChar": 2
+      },
+      "revId": "877e55485b59a7875dd03da76e606b5ca9a342d1",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "869c7177_0d3d1470",
         "filename": "includes/CreatePageHooks.php",
         "patchSetId": 4
@@ -91,6 +163,30 @@
       "revId": "877e55485b59a7875dd03da76e606b5ca9a342d1",
       "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5050292f_38d160f9",
+        "filename": "includes/CreatePageHooks.php",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 4879
+      },
+      "writtenOn": "2021-01-30T22:51:15Z",
+      "side": 1,
+      "message": "Fixed",
+      "parentUuid": "869c7177_0d3d1470",
+      "range": {
+        "startLine": 34,
+        "startChar": 2,
+        "endLine": 34,
+        "endChar": 4
+      },
+      "revId": "877e55485b59a7875dd03da76e606b5ca9a342d1",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
     }
   ]
 }
