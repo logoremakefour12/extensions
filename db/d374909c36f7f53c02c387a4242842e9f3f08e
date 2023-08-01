@@ -1,0 +1,7 @@
+Code-Review+2: L10n-bot <l10n-bot@translatewiki.net>
+Verified+2: jenkins-bot
+Submitted-by: jenkins-bot
+Submitted-at: Tue, 01 Aug 2023 05:56:35 +0000
+Reviewed-on: https://gerrit.wikimedia.org/r/c/mediawiki/extensions/CreatePage/+/943763
+Project: mediawiki/extensions/CreatePage
+Branch: refs/heads/REL1_39
