@@ -1,0 +1,7 @@
+Verified+2: jenkins-bot
+Code-Review+2: Libraryupgrader <tools.libraryupgrader@tools.wmflabs.org>
+Submitted-by: jenkins-bot
+Submitted-at: Mon, 26 Aug 2024 03:07:43 +0000
+Reviewed-on: https://gerrit.wikimedia.org/r/c/mediawiki/extensions/CreatePage/+/1066293
+Project: mediawiki/extensions/CreatePage
+Branch: refs/heads/REL1_42
