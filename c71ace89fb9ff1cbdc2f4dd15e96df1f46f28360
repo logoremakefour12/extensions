@@ -33,6 +33,23 @@
       "message": "1174534 should fix the CI failures.",
       "revId": "c71ace89fb9ff1cbdc2f4dd15e96df1f46f28360",
       "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d922ba3_928f3cdb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11926
+      },
+      "writtenOn": "2025-08-01T11:18:49Z",
+      "side": 1,
+      "message": "recheck",
+      "revId": "c71ace89fb9ff1cbdc2f4dd15e96df1f46f28360",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
     }
   ]
 }
