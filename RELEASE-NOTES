@@ -10,7 +10,7 @@ Extension page on mediawiki.org: https://www.mediawiki.org/wiki/Extension:Create
 === Version 0.2 ===
 (2013-07-07)
 
-* Added 4th parameter to add intial text to the created page.
+* Added 4th parameter to add initial text to the created page.
 * Use of wfMessage rather then wfMsg.
 * Explicit references to globals in entry point file.
 
